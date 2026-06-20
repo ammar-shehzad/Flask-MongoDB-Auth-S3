@@ -9,7 +9,7 @@ loginCollection=db["login"]
 
 
 app=Flask(__name__)
-app.secret_key="2309c1"
+app.secret_key="2309c1Ammar"
 
 
 @app.route("/")
